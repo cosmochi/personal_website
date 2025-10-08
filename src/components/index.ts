@@ -1,0 +1,12 @@
+export { Navigation } from './Navigation';
+export { HeroSection } from './HeroSection';
+export { SocialLinks } from './SocialLinks';
+export { EssaysSection } from './EssaysSection';
+export { ExperienceSection } from './ExperienceSection';
+export { ProjectsSection } from './ProjectsSection';
+export { EducationSection } from './EducationSection';
+export { ContactSection } from './ContactSection';
+export { Footer } from './Footer';
+export { Portfolio } from './Portfolio';
+export { ParallaxBackground } from './ParallaxBackground';
+export { EssayDetail } from './EssayDetail';
