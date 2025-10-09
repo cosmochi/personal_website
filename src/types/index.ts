@@ -14,25 +14,6 @@ export interface ProjectItem {
   hideOnMobile?: boolean;
 }
 
-export interface TimelineItem {
-  date: string;
-  title: string;
-  side: 'left' | 'right';
-}
-
-export interface EnhancedTimelineItem {
-  id: number;
-  date: string;
-  title: string;
-  company: string;
-  type: 'work' | 'education' | 'research';
-  icon: React.ComponentType<any>;
-  description: string;
-  technologies?: string[];
-  achievements?: string[];
-  side: 'left' | 'right';
-}
-
 export interface SocialLink {
   href: string;
   icon: React.ComponentType<any>;

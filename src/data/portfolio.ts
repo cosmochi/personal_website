@@ -1,5 +1,5 @@
-import { Github, Linkedin, Mail, Briefcase, GraduationCap, Code, Microscope, BookOpen } from 'lucide-react';
-import { ExperienceItem, ProjectItem, SocialLink, EnhancedTimelineItem, EssayItem } from '../types';
+import { Github, Linkedin, Mail } from 'lucide-react';
+import { ExperienceItem, ProjectItem, SocialLink, EssayItem } from '../types';
 
 export const personalInfo = {
   name: 'Adam Ababon',
@@ -78,92 +78,9 @@ export const projects: ProjectItem[] = [
   },
 ];
 
-export const enhancedTimeline: EnhancedTimelineItem[] = [
-  {
-    id: 1,
-    date: '2025',
-    title: 'Capital One SWE Internship',
-    company: 'Capital One',
-    type: 'work',
-    icon: Briefcase,
-    description: 'Building GraphQL systems and serverless solutions using Go',
-    technologies: ['Go', 'GraphQL', 'AWS Lambda', 'gqlgen'],
-    achievements: [],
-    side: 'left'
-  },
-  {
-    id: 2,
-    date: '2024',
-    title: 'Raymond James SWE Internship',
-    company: 'Raymond James Financial',
-    type: 'work',
-    icon: Code,
-    description: 'Developed high-performance microservices and caching systems',
-    technologies: ['Java', 'Spring Boot', 'Redis'],
-    achievements: [],
-    side: 'right'
-  },
-  {
-    id: 3,
-    date: '2023',
-    title: 'DeepMotion SWE Internship',
-    company: 'DeepMotion',
-    type: 'work',
-    icon: Code,
-    description: 'Implemented authentication systems and monitoring infrastructure',
-    technologies: ['OAuth 2.0', 'Prometheus', 'Grafana'],
-    achievements: [],
-    side: 'left'
-  },
-  {
-    id: 4,
-    date: '2023',
-    title: 'Started as TA at UF',
-    company: 'University of Florida',
-    type: 'education',
-    icon: BookOpen,
-    description: 'Teaching Assistant for Software Engineering course',
-    achievements: [],
-    side: 'right'
-  },
-  {
-    id: 5,
-    date: '2022',
-    title: 'Began CS + Math at UF',
-    company: 'University of Florida',
-    type: 'education',
-    icon: GraduationCap,
-    description: 'Benacquisto Scholar pursuing dual degree',
-    achievements: [],
-    side: 'left'
-  },
-  {
-    id: 6,
-    date: '2020-2022',
-    title: 'Research at FAU',
-    company: 'Florida Atlantic University',
-    type: 'research',
-    icon: Microscope,
-    description: 'Published research on ML for drug discovery and sleep disorder classification',
-    technologies: ['Python', 'TensorFlow', 'Data Analysis'],
-    achievements: [],
-    side: 'right'
-  }
-];
-
-export const skills = {
-  languages: ['Java', 'Python', 'Go', 'C++', 'C#', 'SQL', 'JavaScript'],
-  technologies: ['AWS', 'Docker', 'Redis', 'MySQL', 'PostgreSQL', 'Amazon Aurora', 'Jenkins'],
-  frameworks: ['Spring Boot', 'React', 'JUnit', 'Maven', 'Express'],
-  topics: ['Distributed Systems', 'Agile Development', 'Object-Oriented Design', 'Data Structures & Algorithms']
-};
-
 export const education = {
   school: 'University of Florida',
-  degree: 'Bachelor of Science in Computer Science and Mathematics',
-  location: 'Gainesville, FL',
-  graduation: 'June 2026',
-  gpa: '3.93/4.0',
-  scholarship: 'Benacquisto Scholar',
-  coursework: ['Advanced Algorithms', 'Distributed Systems', 'Cloud Computing', 'Database Systems', 'Machine Learning Applications']
-}; 
+  degree: 'B.S. Computer Science & Digital Arts'
+};
+
+ 
