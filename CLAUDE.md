@@ -42,7 +42,7 @@ This is a modern React TypeScript portfolio website built with component composi
 **Data Management:**
 - All portfolio content centralized in `src/data/portfolio.ts`
 - Comprehensive TypeScript interfaces in `src/types/index.ts`
-- Data includes: personalInfo, socialLinks, experiences, projects, timeline, skills, education
+- Data includes: personalInfo, socialLinks, essays, experiences, projects, education
 
 **Custom Hooks:**
 - `useScrolled` hook in `src/hooks/` manages scroll state
@@ -52,7 +52,7 @@ This is a modern React TypeScript portfolio website built with component composi
 Key interfaces include:
 - `ExperienceItem` - Job/internship data structure
 - `ProjectItem` - Project cards with tech stack
-- `TimelineItem` & `EnhancedTimelineItem` - Career timeline
+- `EssayItem` - Essay/blog post data structure
 - `SocialLink` - Social media links with icons
 
 ### File Organization

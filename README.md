@@ -10,14 +10,16 @@ src/
 │   ├── Navigation.tsx    # Navigation bar component
 │   ├── HeroSection.tsx   # Landing section component
 │   ├── SocialLinks.tsx   # Reusable social media links
+│   ├── EssaysSection.tsx # Essays section wrapper
+│   ├── EssayDetail.tsx   # Individual essay detail page
 │   ├── ExperienceSection.tsx # Experience section wrapper
 │   ├── ExperienceCard.tsx    # Individual experience card
-│   ├── Timeline.tsx      # Career timeline component
 │   ├── ProjectsSection.tsx   # Projects section wrapper
 │   ├── ProjectCard.tsx   # Individual project card
-│   ├── ContactSection.tsx    # Contact section component
+│   ├── EducationSection.tsx  # Education section component
 │   ├── Footer.tsx        # Footer component
 │   ├── Portfolio.tsx     # Main portfolio component
+│   ├── ParallaxBackground.tsx # Animated background component
 │   └── index.ts          # Component exports
 ├── hooks/                # Custom React hooks
 │   └── useScrolled.ts    # Hook for scroll state management
@@ -25,7 +27,7 @@ src/
 │   └── index.ts          # Interface definitions
 ├── data/                 # Static data and content
 │   └── portfolio.ts      # Portfolio content and data
-├── App.tsx               # Main App component
+├── App.tsx               # Main App component with routing
 ├── main.tsx              # Application entry point
 └── index.css             # Global styles and Tailwind imports
 ```
@@ -83,15 +85,18 @@ npm run build
 - **TypeScript** - Type safety
 - **Tailwind CSS** - Utility-first CSS framework
 - **Vite** - Build tool and dev server
+- **React Router** - Client-side routing
 - **Lucide React** - Icon library
 
 ## 📱 Features
 
 - Responsive design that works on all devices
 - Smooth scrolling navigation
-- Animated background elements
+- Animated parallax background elements
+- Essay/blog section with detailed view pages
 - Hover effects and transitions
 - Custom scrollbar styling
+- Client-side routing with React Router
 - Accessible markup with proper ARIA labels
 
 ## 🎨 Customization
